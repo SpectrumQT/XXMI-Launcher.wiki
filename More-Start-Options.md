@@ -77,6 +77,27 @@ To start the game **through Steam** (to enable tracking, achievements, or access
 
 ---
 
+## 🎮 Direct Steam Launch
+
+To start the game with **WWMI** via **[▶ Play]** button on Steam:
+
+- Go to **Steam Library → Wuthering Waves → Right Click → Properties → General**
+
+- Set the **Launch Options** to:
+
+```cmd
+"C:\Path\To\XXMI-Launcher\Resources\Bin\XXMI Launcher.exe" && %command%
+```
+- **[Optional]** If you want Steam to track the game, also add the following to **XXMI Launcher → Settings → Advanced → Custom Launch**
+
+```cmd
+"C:\Program Files (x86)\Steam\steam.exe" -applaunch 3513350 -DisableModule=streamline -dx11 -d3d11
+```
+
+> 🕐 **Note:** This optional step introduces a ~10 second delay due to Steam's CLI startup time.
+
+---
+
 ## 📎 Additional Notes
 
 - Always ensure file paths and game-specific arguments match your local configuration.
