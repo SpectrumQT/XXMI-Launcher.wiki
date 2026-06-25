@@ -69,15 +69,13 @@ To start the game **through Steam** (to enable time tracking, achievements, or a
 
 > 🕐 **Note:** Launching via Steam introduces a ~10 second delay due to Steam's CLI startup time.
 
-- Go to **XXMI Launcher → Settings → Advanced → Custom Launch**
-
-- For **Wuthering Waves**, set the command to:
+- For **Wuthering Waves**, set **Custom Launch** command (located at **XXMI Launcher → Settings → Advanced**) to:
 
 ```cmd
 "C:\Program Files (x86)\Steam\steam.exe" -applaunch 3513350 -dx11
 ```
 
-- For **Zenless Zone Zero**, set the command to:
+- For **Zenless Zone Zero**, set **Custom Launch** command (located at **XXMI Launcher → Settings → Advanced**) to:
 
 ```cmd
 "C:\Program Files (x86)\Steam\steam.exe" -applaunch 4162040
@@ -85,9 +83,7 @@ To start the game **through Steam** (to enable time tracking, achievements, or a
 
 - To bypass Hoyoverse launcher and start **Zenless Zone Zero** directly:
 
-  - Go to **Steam Library → Zenless Zone Zero → Right Click → Properties → General**
-
-  - Set the **Launch Options** to:
+  - Set **Launch Options** (located at **Steam Library → Zenless Zone Zero → Right Click → Properties → General**) to:
 
   ```cmd
   "C:\Program Files (x86)\Steam\steamapps\common\Zenless Zone Zero\games\ZenlessZoneZero Game\ZenlessZoneZero.exe" %command%
@@ -99,7 +95,7 @@ To start the game **through Steam** (to enable time tracking, achievements, or a
 
 To start the game with **Model Importer** via **[▶ Play]** button on **Steam**:
 
-- For **Wuthering Waves**, set **Launch Options** (**Steam Library → Wuthering Waves → Right Click → Properties → General**) to:
+- For **Wuthering Waves**, set **Launch Options** (located at **Steam Library → Wuthering Waves → Right Click → Properties → General**) to:
 
 ```cmd
 "C:\Path\To\XXMI Launcher\Resources\Bin\XXMI Launcher.exe" && %command%
