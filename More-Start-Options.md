@@ -57,47 +57,60 @@ To configure the launcher to start an **external tool** (which in turn starts th
 start "" /D "C:\Path\To\Work\Dir" "C:\Path\To\Tool\tool.exe" -arg1 -arg2
 ```
 
-> ⚠️ **Wuthering Waves** must be started in DirectX 11 mode with `-DisableModule=streamline -dx11 -d3d11` args, else WWMI will crash.
+> ⚠️ **Wuthering Waves** must be started in DirectX 11 mode with `-dx11` arg, else **WWMI** will **crash**.
 
 ---
 
 ## 🎮 Native Steam Launch
 
-To start the game **through Steam** (to enable tracking, achievements, or access to the Steam overlay/shop), use:
+To start the game **through Steam** (to enable time tracking, achievements, or access to the Steam overlay/shop), use:
 
-- Go to **Settings → Advanced → Custom Launch**
+> ⚠️ Examples below are provided for default Steam library path on disk `C:`. You may need to adjust them if Steam or game is installed to different location.
+
+> 🕐 **Note:** Launching via Steam introduces a ~10 second delay due to Steam's CLI startup time.
+
+- Go to **XXMI Launcher → Settings → Advanced → Custom Launch**
 
 - For **Wuthering Waves**, set the command to:
 
 ```cmd
-"C:\Program Files (x86)\Steam\steam.exe" -applaunch 3513350 -DisableModule=streamline -dx11 -d3d11
+"C:\Program Files (x86)\Steam\steam.exe" -applaunch 3513350 -dx11
 ```
 
-> 🕐 **Note:** Launching via Steam introduces a ~10 second delay due to Steam's CLI startup time.
+- For **Zenless Zone Zero**, set the command to:
+
+```cmd
+"C:\Program Files (x86)\Steam\steam.exe" -applaunch 4162040
+ ```
+
+- To bypass Hoyoverse launcher and start **Zenless Zone Zero** directly:
+
+  - Go to **Steam Library → Zenless Zone Zero → Right Click → Properties → General**
+
+  - Set the **Launch Options** to:
+
+  ```cmd
+  "C:\Program Files (x86)\Steam\steamapps\common\Zenless Zone Zero\games\ZenlessZoneZero Game\ZenlessZoneZero.exe" %command%
+  ```
 
 ---
 
 ## 🎮 Direct Steam Launch
 
-To start the game with **WWMI** via **[▶ Play]** button on Steam:
+To start the game with **Model Importer** via **[▶ Play]** button on **Steam**:
 
-- Go to **Steam Library → Wuthering Waves → Right Click → Properties → General**
-
-- Set the **Launch Options** to:
+- For **Wuthering Waves**, set **Launch Options** (**Steam Library → Wuthering Waves → Right Click → Properties → General**) to:
 
 ```cmd
-"C:\Path\To\XXMI-Launcher\Resources\Bin\XXMI Launcher.exe" && %command%
+"C:\Path\To\XXMI Launcher\Resources\Bin\XXMI Launcher.exe" && %command%
 ```
+
 - **[Optional]** If you want Steam to track the game, also add the following to **XXMI Launcher → Settings → Advanced → Custom Launch**
 
-```cmd
-"C:\Program Files (x86)\Steam\steam.exe" -applaunch 3513350 -DisableModule=streamline -dx11 -d3d11
-```
+  ```cmd
+  "C:\Program Files (x86)\Steam\steam.exe" -applaunch 3513350 -dx11
+  ```
 
 > 🕐 **Note:** This optional step introduces a ~10 second delay due to Steam's CLI startup time.
 
----
-
-## 📎 Additional Notes
-
-- Always ensure file paths and game-specific arguments match your local configuration.
+- For **Zenless Zone Zero** use **Native Steam Launch** above. ZZZ support for **Direct Steam Launch** will be implemented later.
