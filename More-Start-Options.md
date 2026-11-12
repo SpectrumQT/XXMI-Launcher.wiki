@@ -8,8 +8,13 @@ The **XXMI Launcher** supports a wide range of customization options for control
 
 To make the launcher load a **Model Importer** and wait until the game is started manually or by another tool:
 
-- Go to **Settings → Advanced → Custom Launch**
-- Set the command to:
+- Select **Manual** in **XXMI Launcher → Settings → General → Launch Settings → Game Launch** option menu.
+
+Alternatively:
+
+- Select **Custom** in **XXMI Launcher → Settings → General → Launch Settings → Game Launch** option menu.
+
+- Set **Launch Command** to:
 
   ```cmd
   REM
@@ -43,9 +48,9 @@ start "" /D "C:\Path\To\Work\Dir" "C:\Games\XXMI Launcher\Resources\Bin\XXMI Lau
 
 To configure the launcher to start an **external tool** (which in turn starts the game), set the command in:
 
-- Go to **Settings → Advanced → Custom Launch**
+- Select **Custom** in **XXMI Launcher → Settings → General → Launch Settings → Game Launch** option menu.
 
-- Set the command to:
+- Set **Launch Command** to:
 
 ```cmd
 "C:\Path\To\Tool\tool.exe" -arg1 -arg2
