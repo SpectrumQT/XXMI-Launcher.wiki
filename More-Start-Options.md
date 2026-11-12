@@ -63,7 +63,7 @@ start "" /D "C:\Path\To\Work\Dir" "C:\Path\To\Tool\tool.exe" -arg1 -arg2
 
 ## 🎮 Native Steam Launch
 
-**XXMI Launcher** now features fully automated integration with **Steam**.
+**XXMI Launcher** features fully automated integration with **Steam**.
 
 To start the game **through Steam** (enables time tracking and access to the Steam overlay/shop):
 
